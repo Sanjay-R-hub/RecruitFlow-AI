@@ -67,7 +67,8 @@ with intake:
                     st.download_button('Download exception report',pd.DataFrame(issues).to_csv(index=False),'import_exceptions.csv','text/csv')
                 if st.button('Import valid rows',type='primary'):
                     added=insert_candidates(conn,valid)
-                    st.success(f'Imported {added} records; {len(valid)-added} existing records skipped. Refresh to see updated metrics.')
+                    st.success(f'Imported {added} records; {len(valid)-added} existing records skipped.')
+                    st.rerun()
             except (UnicodeError,ValueError) as exc:
                 st.error(str(exc))
 with pipeline:
