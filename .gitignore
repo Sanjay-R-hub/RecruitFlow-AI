@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Local candidate records and backups
+*.db
+*.db-*
+*.sqlite*
+*.bak
+*.phase*.bak
+# Benchmark outputs
+benchmark_input.csv
+benchmark_results.json
+# Local configuration
+.env
+.env.*
+.streamlit/secrets.toml
+# OS/editor
+.DS_Store
+.vscode/
