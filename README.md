@@ -1,5 +1,12 @@
 # RecruitFlow AI | Recruitment Operations Automation
 
+**Live demo:** https://recruitflow-ai-sanjay.streamlit.app/
+
+## Try it with sample data
+1. Download [sample_500_candidates.csv](sample_500_candidates.csv) (fictional data).
+2. Open the live demo and go to the **Intake** tab.
+3. Upload the file. Expected: 460 valid, 40 invalid/duplicate, 40 normalized.
+
 **Status:** Local-first portfolio application, not production applicant-tracking software.
 
 ## Business problem
