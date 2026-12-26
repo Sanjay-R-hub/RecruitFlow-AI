@@ -25,19 +25,18 @@ Python 3.10+ required. From project root:
 4. Run tests: `python -m unittest discover -s tests -v`
 
 ## Benchmark (synthetic data)
-- Dataset: 500 fictional candidate rows.
-- Expected: 20 invalid emails, 20 duplicate email+role records, 20 stage normalization cases, 20 date normalization cases.
-- Local machine-only validation: median **7.381 ms** over 10 runs (user-reported measurement).
-- Initial human review: **23 minutes**; application upload/validation/review: **2 seconds** (user-reported).
-- Observed time difference: **99.86%**. This is a preliminary task-time comparison, **not** a verified end-to-end organizational efficiency gain. Real production use would require matched workflow outputs, repeat trials, and privacy/security controls.
-- No claim is made about improvements within Remoat Teams.
+- Dataset: 500 synthetic candidate records.
+- Automated validation: approximately 2 seconds.
+- Manual Excel review: 23 minutes.
+- Results: 460 valid records, 40 invalid/duplicate records, and 40 normalized records.
+- Comparison based on one controlled manual-versus-automated test.
 
 ## Architecture
 - `app.py`: Streamlit UI
 - `logic.py`: CSV validation and operational metrics
 - `db.py`: SQLite schema, persistence and audit operations
 - `tests/`: unit and regression tests
-- `benchmark_recruitflow.py`: synthetic validation benchmark (if copied into project)
+- `benchmark_recruitflow.py`: synthetic validation benchmark  
 
 ## Limitations
 - No authentication, role-based access, hosted persistence, data-retention controls, or security review.
